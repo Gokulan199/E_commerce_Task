@@ -116,7 +116,8 @@
       "stock": 25,
       "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&h=500&fit=crop",
       "description": "Refreshing organic green tea leaves"
-    },{
+    },
+    {
       "id": "12",
       "name": "Chocolate Chip Cookies",
       "categoryId": 5,
@@ -124,7 +125,8 @@
       "stock": 30,
       "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&h=500&fit=crop",
       "description": "Delicious homemade chocolate chip cookies"
-    },{
+    },
+    {
       "id": "13",
       "name": "chicken biryani",
       "categoryId": 5,
@@ -132,7 +134,8 @@
       "stock": 15,
       "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=500&h=500&fit=crop",
       "description": "Tasty chicken biryani with aromatic spices"
-    },{
+    },
+    {
       "id": "14",
       "name": "LED Desk Lamp",
       "categoryId": 4,
@@ -342,6 +345,12 @@
       "id": "b6b0",
       "userId": "If7E3odQIyW3M1Cf4iMbeadZ9Wz1",
       "productId": "5",
+      "quantity": 2
+    },
+    {
+      "id": "aefa",
+      "userId": "If7E3odQIyW3M1Cf4iMbeadZ9Wz1",
+      "productId": "14",
       "quantity": 1
     }
   ]
